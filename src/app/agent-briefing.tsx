@@ -16,13 +16,18 @@ const projectDetails = {
     href: "https://simplemuscle.ai",
     category: "Personal fitness data for AI assistants",
   },
+  "simple-listen": {
+    name: "Simple Listen",
+    href: "https://simplelisten.com",
+    category: "Private podcast feeds",
+  },
   "simple-unmark": {
     name: "Simple Unmark",
     href: "https://simpleunmark.com",
     category: "AI text cleanup",
   },
   "simple-photo-gallery": {
-    name: "Simple Photo Gallery",
+    name: "Simple Photo",
     href: "https://simple.photo",
     category: "Story-driven photo galleries",
   },

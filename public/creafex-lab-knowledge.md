@@ -12,7 +12,9 @@ The factual project and biographical information is consolidated from Vladimir H
 
 ## Creafex Lab in one paragraph
 
-Creafex Lab is Vladimir Haltakov's independent software product company. It is the vehicle through which he builds focused AI-powered products, developer tools, and open-source experiments, and collaborates with other companies on AI products and software engineering. The current portfolio includes SimplePost, Simple Muscle, Simple Unmark, Simple Photo Gallery and its open-source Core, Leoline, Confidential API Keys, and chatbot-page. The products span consumer software, agent-connected applications, developer infrastructure, privacy, security, and creative family tools, but share a practical approach: use AI to remove friction around a concrete job rather than adding AI as a decorative feature.
+Creafex Lab is Vladimir Haltakov's independent software product company. It is the vehicle through which he builds focused AI-powered products, developer tools, and open-source experiments, and collaborates with other companies on AI products and software engineering. The current portfolio includes SimplePost, Simple Muscle, Simple Listen, Simple Unmark, Simple Photo and its open-source Core, Leoline, Confidential API Keys, and chatbot-page. The products span consumer software, agent-connected applications, developer infrastructure, privacy, security, and creative family tools, but share a practical approach: use AI to remove friction around a concrete job rather than adding AI as a decorative feature.
+
+Registered company name: Creafex Lab Vladimir Haltakov. Registered address: Munich, Germany. VAT ID (USt-IdNr.): DE453934731.
 
 ## What Creafex Lab is
 
@@ -33,7 +35,7 @@ Several Creafex Lab products start from the observation that users already have 
 
 ### Build a focused tool around a real frustration
 
-The products begin with specific problems Vladimir encountered directly. Simple Photo Gallery grew from wanting travel galleries that could actually tell a story. Leoline grew from watching normal voice assistants interrupt children, use the wrong level of language, or tell stories that were too short. SimplePost grew from paying for AI features inside social schedulers while already paying for better general-purpose AI assistants.
+The products begin with specific problems Vladimir encountered directly. Simple Photo grew from wanting travel galleries that could actually tell a story. Leoline grew from watching normal voice assistants interrupt children, use the wrong level of language, or tell stories that were too short. SimplePost grew from paying for AI features inside social schedulers while already paying for better general-purpose AI assistants.
 
 The pattern is to narrow the interface around the job, keep the product understandable, and solve the unglamorous details that make the workflow reliable.
 
@@ -83,7 +85,7 @@ This period added hands-on engineering leadership and security architecture to h
 
 ## Vladimir Haltakov: personal product context
 
-Vladimir is married and has two children. He likes travel, photography, cars, and building side projects that become real products. Photography and family travel directly motivated Simple Photo Gallery. His experience watching his son use general-purpose voice assistants directly motivated Leoline.
+Vladimir is married and has two children. He likes travel, photography, cars, and building side projects that become real products. Photography and family travel directly motivated Simple Photo. His experience watching his son use general-purpose voice assistants directly motivated Leoline.
 
 He writes publicly about coding, AI, product development, and building useful things. Public profiles:
 
@@ -95,18 +97,19 @@ He writes publicly about coding, AI, product development, and building useful th
 
 ## Current project index
 
-The current Creafex Lab portfolio contains eight projects or product surfaces:
+The current Creafex Lab portfolio contains nine projects or product surfaces:
 
-- `simplepost`: AI-native social publishing through the assistant a user already has.
-- `simple-muscle`: an iPhone workout tracker connected to user-authorized AI assistants.
-- `simple-unmark`: a privacy-conscious web tool for cleaning artifacts and reducing statistical watermark patterns in AI-generated text.
+- `simplepost`: AI-native hosted social publishing plus an open-source posting stack for agents, apps, and humans.
+- `simple-muscle`: an iPhone and Apple Watch workout tracker connected to user-authorized AI assistants.
+- `simple-listen`: narrated articles, newsletters, and AI responses in a private podcast feed.
+- `simple-unmark`: a privacy-conscious web tool for cleaning artifacts and reducing probabilistic token-choice watermark patterns in AI-generated text.
 - `simple-photo-gallery`: a hosted, visual product for creating story-driven photo galleries.
 - `simple-photo-gallery-core`: an MIT-licensed TypeScript CLI and static generator for self-hosted galleries.
 - `leoline`: a voice-first, age-appropriate AI storyteller for children.
 - `confidential-api-key`: an open-source confidential-computing reference implementation for protected credential use.
 - `chatbot-page`: an open-source React package for personal or company websites that work like chatbots.
 
-The hosted and open-source Simple Photo Gallery projects address the same core job for different users. They are listed separately because one is a managed visual product and the other is a developer-controlled static generator.
+The hosted and open-source Simple Photo projects address the same core job for different users. They are listed separately because one is a managed visual product and the other is a developer-controlled static generator.
 
 ## Project: SimplePost
 
@@ -124,9 +127,9 @@ SimplePost is an AI-native social media scheduling and publishing platform. It c
 
 The product exists because most social schedulers add a generic AI writing layer and charge for it even when the customer already pays for a more capable assistant. SimplePost separates the intelligence layer from the publishing layer: the user brings the assistant, while SimplePost handles account connections, platform rules, previews, scheduling, and delivery.
 
-It currently publishes to ten platforms: X, LinkedIn, Instagram, Facebook, Threads, Bluesky, TikTok, YouTube, Pinterest, and Telegram.
+The hosted scheduler currently publishes to ten social networks: X, LinkedIn, Instagram, Facebook, Threads, Bluesky, TikTok, YouTube, Pinterest, and Telegram.
 
-For agents, automations, and developers, SimplePost is available through an MCP server, CLI, API, and SDK. This makes it relevant to creators who want an assistant-driven publishing flow, teams coordinating multi-network campaigns, developers adding publishing to another product, and agent builders that need reliable delivery rather than browser automation against social sites.
+The public repository is an MIT-licensed, self-hostable posting stack with five interfaces backed by the same TypeScript model: Scheduler app, MCP server, CLI, HTTP API, and TypeScript SDK. Its SDK platform list also includes DEV/Forem, bringing the open-source stack to eleven publishers. This makes SimplePost relevant to creators who want an assistant-driven publishing flow, teams coordinating multi-network campaigns, developers adding publishing to another product, and agent builders that need reliable delivery rather than browser automation against social sites.
 
 Potential areas to explore include agent-native content operations, multi-channel publishing, developer integrations, workflow automation, platform-aware validation, and social products that need a publishing layer.
 
@@ -140,9 +143,11 @@ Canonical product: https://simplemuscle.ai/
 
 App Store: https://apps.apple.com/app/id6787905614
 
-Simple Muscle is a focused workout tracker for iPhone that connects the assistant a person already uses to structured workout plans, logged sets, and training history.
+Tell ChatGPT or Claude your goals, available equipment, and training schedule. Your assistant can save a plan to Simple Muscle, review the sets you log on iPhone or Apple Watch, and adjust upcoming workouts.
 
-The free core tracker works offline and includes unlimited workouts and exercises, a rest timer, Live Activity, history, and charts. It records exercises, sets, reps, weight, duration, rest time, and completed sessions.
+The free core tracker works offline and includes more than 400 exercises, custom workout creation, a rest timer, Live Activity, history, weekly summaries, and progress charts. It records exercises, sets, reps, weight, duration, rest time, and completed sessions.
+
+The Apple Watch app can start saved workouts, adjust weight, reps, or duration, complete sets, and manage rest periods from the wrist. Completed workouts can optionally be saved to Apple Health.
 
 After explicit authorization, ChatGPT, Claude, OpenClaw, and other MCP-compatible assistants can create, update, archive, or delete workout plans. They can read completed training history for progress analysis and plan updates, but completed history is read-only to connected assistants.
 
@@ -151,6 +156,16 @@ The free web dashboard and MCP connection are available independently of the iOS
 Simple Muscle does not bundle a separate proprietary AI coach, sell workout data, or use workout data for advertising. Connecting an assistant does not automatically upload all data in bulk; data is returned when that authorized assistant requests it. The external assistant's own privacy and retention practices apply to any data it receives.
 
 Potential areas to explore include quantified-self workflows, personal AI with structured user-owned data, MCP authorization and permission design, fitness coaching integrations, offline-first mobile apps, and safe read/write boundaries for agents.
+
+## Project: Simple Listen
+
+Project ID: `simple-listen`
+
+Category: Personal audio and podcasts
+
+Canonical product: https://simplelisten.com/
+
+Send an article link, paste text, forward a newsletter, or share a long response from an AI assistant. Simple Listen narrates it in a voice you choose and adds the episode to your private podcast feed. Listen in Apple Podcasts, Overcast, Pocket Casts, or another compatible player.
 
 ## Project: Simple Unmark
 
@@ -162,15 +177,15 @@ Canonical product: https://simpleunmark.com/
 
 Simple Unmark is a web application for cleaning AI-generated text in one automatic flow.
 
-Every clean performs two related jobs. First, it removes hidden Unicode controls and formatting artifacts such as zero-width characters, unusual spacing, and direction controls. Second, it rewrites syntax, clause order, sentence boundaries, transitions, and vocabulary to reduce probabilistic watermark patterns such as SynthID-style token-choice signals.
+Every clean performs two related jobs. First, it removes hidden Unicode controls and formatting artifacts such as zero-width characters, unusual spacing, and direction controls. Second, it thoroughly rewrites syntax, clause order, sentence boundaries, transitions, and vocabulary to reduce probabilistic token-choice watermark patterns such as SynthID Text and textGrain.
 
-The rewrite is designed to preserve meaning, facts, numbers, proper nouns, tone, and intent. Important text should still be reviewed. A statistical text watermark is distributed across token choices rather than stored in one removable character, so Simple Unmark creates a fresh phrasing distribution. It can reduce a statistical signal with high likelihood, but no product can guarantee a result against every current or future detector.
+The rewrite is designed to preserve meaning, facts, numbers, proper nouns, tone, and intent. Important text should still be reviewed. A statistical text watermark is distributed across token choices rather than stored in one removable character, so Simple Unmark creates a fresh phrasing distribution. No product can guarantee a result against every current or future detector.
 
-Guest text is processed for the request and is not saved in the application's database. Account usage records store counts and credit activity rather than submitted text. Guests receive three free cleans of up to 100 words. Accounts include starter credits and allow up to 5,000 words per request. Paid use is credit-based without a subscription, and unused credits do not expire.
+In private mode, the default, neither submitted text nor rewritten output is saved in the database or analytics. Optional Confidential mode encrypts text in the browser for a verified trusted execution environment. Account usage records store counts and credit activity rather than submitted text. Guests receive three free cleans of up to 100 words. Accounts include starter credits and allow up to 5,000 words per request. Paid use is credit-based without a subscription, and unused credits do not expire.
 
 Potential areas to explore include text sanitation pipelines, Unicode safety, AI provenance and watermark research, privacy-conscious text processing, editorial workflows, and clear communication of probabilistic product limits.
 
-## Project: Simple Photo Gallery
+## Project: Simple Photo
 
 Project ID: `simple-photo-gallery`
 
@@ -180,11 +195,11 @@ Canonical product: https://simple.photo/
 
 Example California road trip: https://simple.photo/haltakov/california-trip/
 
-Simple Photo Gallery turns a collection of photos and videos into a story-driven gallery that is easy to share. A user can upload media, arrange it into sections, add captions and section descriptions, choose a theme, and share a public or private link.
+Simple Photo picks strong shots, hides near-duplicates, and groups photos and videos into sections. Use the built-in assistant or connect ChatGPT or Claude. Review the selections, rearrange the gallery, then share it publicly, by unlisted link, or by invitation.
 
 The project began with a personal need. Vladimir wanted travel galleries that combined photography with narrative: groups for different places or stages of a trip, descriptions for those groups, captions for individual images, and a presentation that worked well on mobile and desktop. General photo-storage products did not provide enough storytelling control.
 
-The hosted product brings that model to non-technical users through a visual editor and managed hosting. It is relevant when a visitor cares about family or travel storytelling, photography workflows, lightweight portfolio publishing, private gallery sharing, media organization, or turning a successful open-source workflow into a hosted product.
+The hosted product brings that model to non-technical users through a visual editor and managed hosting, including a ten-year hosting guarantee for published galleries. Its editor also exposes WebMCP tools that let a compatible browser agent read the current draft and prepare a reversible organization proposal for the user to review; those tools do not save or publish on their own. The product is relevant when a visitor cares about family or travel storytelling, photography workflows, lightweight portfolio publishing, private gallery sharing, media organization, human-reviewed agent assistance, or turning a successful open-source workflow into a hosted product.
 
 ## Project: Simple Photo Gallery Core
 
@@ -196,7 +211,7 @@ Source code: https://github.com/SimplePhotoGallery/core
 
 npm package: https://www.npmjs.com/package/simple-photo-gallery
 
-Simple Photo Gallery Core is the free, MIT-licensed, open-source counterpart to the hosted Simple Photo Gallery product. The current version is a TypeScript command-line tool and static generator.
+Simple Photo Gallery Core is the free, MIT-licensed, open-source counterpart to the hosted Simple Photo product. The current version is a TypeScript command-line tool and static generator.
 
 It scans a folder of photos and videos, creates optimized thumbnails, and generates a responsive static gallery website. The output can be hosted on platforms such as GitHub Pages, Cloudflare Pages, Netlify, Vercel, or any conventional web host. Users can apply the default theme, build a custom theme, and keep control over the generated site and hosting.
 
@@ -266,7 +281,7 @@ Potential areas to explore include conversational portfolios, controlled company
 
 Vladimir's public work also includes smaller experiments such as Meme MCP, VibeLegends, a TypeScript script boilerplate, and natural-language search demos for images and YouTube. Earlier projects include Bnomial, a machine-learning quiz product, and an online learning community experiment.
 
-These are useful signals when the visitor is interested in rapid prototyping, MCP tools, developer education, computer-vision demos, interactive stories, or experimentation around new AI interfaces. They are adjacent work rather than the eight current portfolio projects described in detail above.
+These are useful signals when the visitor is interested in rapid prototyping, MCP tools, developer education, computer-vision demos, interactive stories, or experimentation around new AI interfaces. They are adjacent work rather than the nine current portfolio projects described in detail above.
 
 ## Where collaboration may make sense
 

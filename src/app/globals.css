@@ -226,17 +226,13 @@ main {
 .project-preview {
   position: relative;
   z-index: 1;
-  /* Matches the 1.6 aspect the screenshots are captured at, so the whole
-     landing page fold stays visible at every card width. */
-  aspect-ratio: 1.6;
+  aspect-ratio: 1270 / 760;
   overflow: hidden;
   border: 1px solid rgba(128, 141, 175, 0.18);
   border-radius: 17px;
   background: #eef2f8;
 }
 
-/* Every screenshot is captured at the preview's own 1.6 aspect, so `cover`
-   crops nothing — the whole landing page fold stays visible. */
 .project-screenshot {
   display: block;
   width: 100%;
@@ -779,8 +775,11 @@ footer {
   height: 17px;
 }
 
-footer > span {
+.company-details {
   justify-self: end;
+  color: #57627c;
+  font-size: 12px;
+  line-height: 1.6;
 }
 
 .simple-not-found {
@@ -940,7 +939,8 @@ footer > span {
     min-height: 130px;
   }
 
-  footer > span {
+  .company-details {
+    margin-bottom: 20px;
     grid-column: 1 / -1;
     justify-self: start;
   }

@@ -19,61 +19,73 @@ const socials = [
 
 const projects = [
   {
-    name: "Simple Photo Gallery",
+    name: "Simple Photo",
     label: "Photo stories",
-    description:
-      "Turn a folder of photos into a thoughtful story you can share with anyone.",
+    description: "AI picks the best shots from your camera roll, hides near-duplicates, and groups photos and videos into a gallery you can review and share.",
     href: "https://simple.photo",
     accent: "blue",
-    icon: "/products/simple-photo-gallery-icon.png",
-    screenshot: "/products/simple-photo-gallery.avif",
-    imageAlt: "The Simple Photo Gallery landing page",
+    icon: "/products/simple-photo-icon.png",
+    screenshot: "/products/simple-photo-launch.jpg",
+    imageAlt: "Trip photos grouped by place in Simple Photo",
   },
   {
-    name: "Simple Post",
+    name: "SimplePost",
     label: "Social publishing",
-    description:
-      "Plan, write, and publish social posts without turning it into a noisy workflow.",
+    description: "Draft in ChatGPT or Claude, preview each post, and schedule it across 10 social networks from the same chat.",
     href: "https://simplepost.social",
     accent: "violet",
     icon: "/products/simple-post-icon.png",
-    screenshot: "/products/simple-post.avif",
-    imageAlt: "The Simple Post landing page",
+    screenshot: "/products/simple-post-launch.jpg",
+    imageAlt: "A social post preview in the SimplePost chat app",
   },
   {
     name: "Simple Muscle",
-    label: "AI-native fitness",
-    description:
-      "A focused workout tracker your AI assistant can understand and update.",
+    label: "Strength training",
+    description: "Plan workouts with ChatGPT or Claude, log sets on your iPhone or Apple Watch, and ask your assistant to adjust your next session.",
     href: "https://simplemuscle.ai",
     accent: "indigo",
     icon: "/products/simple-muscle-icon.png",
-    screenshot: "/products/simple-muscle.avif",
-    imageAlt: "The Simple Muscle landing page",
+    screenshot: "/products/simple-muscle-launch.jpg",
+    imageAlt: "Simple Muscle workout plan, set logger, and Apple Watch controls",
   },
   {
     name: "Simple Unmark",
     label: "AI text cleanup",
-    description:
-      "Remove hidden artifacts and reduce statistical watermark patterns in AI text.",
+    description: "Strip invisible characters and rephrase text to reduce statistical watermark patterns. Private mode keeps the input and output out of the database and analytics.",
     href: "https://simpleunmark.com",
     accent: "teal",
     icon: "/products/simple-unmark-icon.png",
-    screenshot: "/products/simple-unmark.jpg",
-    imageAlt: "Simple Unmark, a tool for removing watermarks from AI text",
+    screenshot: "/products/simple-unmark-launch.jpg",
+    imageAlt: "Original and rewritten text side by side in Simple Unmark",
+  },
+  {
+    name: "Simple Listen",
+    label: "Personal podcasts",
+    description: "Turn articles, newsletters, and long AI answers into narrated episodes in your private feed. Listen in the podcast app you already use.",
+    href: "https://simplelisten.com",
+    accent: "orange",
+    icon: "/products/simple-listen-icon.png",
+    screenshot: "/products/simple-listen-launch.jpg",
+    imageAlt: "A Simple Listen feed playing in Apple Podcasts",
   },
   {
     name: "Leoline",
     label: "Stories for kids",
-    description:
-      "A voice-first storyteller that creates unique, age-appropriate adventures for children.",
+    description: "Kids tell Leoline what they want to hear. The orange rabbit tells a story aloud, using the age, interests, and story rules their parents choose.",
     href: "https://leoline.fun",
     accent: "orange",
     icon: "/products/leoline-icon.png",
-    screenshot: "/products/leoline-social.avif",
-    imageAlt: "Leoline, the orange rabbit storyteller for children",
+    screenshot: "/products/leoline-launch.jpg",
+    imageAlt: "Leoline’s orange rabbit inviting a child to start a story",
   },
 ] as const;
+
+const company = {
+  legalName: "Creafex Lab Vladimir Haltakov",
+  city: "Munich",
+  country: "Germany",
+  vatID: "DE453934731",
+};
 
 function JsonLd() {
   const data = {
@@ -81,6 +93,13 @@ function JsonLd() {
     "@type": "Organization",
     "@id": "https://creafexlab.com/#organization",
     name: "Creafex Lab",
+    legalName: company.legalName,
+    vatID: company.vatID,
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: company.city,
+      addressCountry: "DE",
+    },
     url: "https://creafexlab.com",
     logo: "https://creafexlab.com/logo-mark.png",
     description:
@@ -228,8 +247,8 @@ export default function Home() {
                     className="project-screenshot"
                     src={project.screenshot}
                     alt={project.imageAlt}
-                    width={1440}
-                    height={900}
+                    width={1270}
+                    height={760}
                     sizes="(max-width: 760px) calc(100vw - 54px), (max-width: 1100px) 46vw, 520px"
                     priority={index === 0}
                     fetchPriority={index === 0 ? "high" : "auto"}
@@ -314,7 +333,12 @@ export default function Home() {
               </li>
             ))}
           </ul>
-          <span>© {new Date().getFullYear()}</span>
+          <div className="company-details" id="company-information">
+            <strong>Company information</strong>
+            <div>© {new Date().getFullYear()} {company.legalName}</div>
+            <div>Registered address · {company.city}, {company.country}</div>
+            <div>VAT ID (USt-IdNr.) · {company.vatID}</div>
+          </div>
         </footer>
       </div>
       <JsonLd />

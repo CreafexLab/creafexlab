@@ -9,11 +9,12 @@ Creafex Lab is Vladimir Haltakov's independent product company.
 
 ## Products
 
-- [Simple Photo Gallery](https://simple.photo/) — Turn a collection of photos into a story-driven gallery that is easy to share.
-- [SimplePost](https://simplepost.social/) — Draft, schedule, and publish social posts from AI assistants.
-- [Simple Muscle](https://simplemuscle.ai/) — A focused iPhone workout tracker that connects training data to AI assistants.
-- [Simple Unmark](https://simpleunmark.com/) — Remove hidden artifacts and reduce statistical watermark patterns in AI text.
-- [Leoline](https://leoline.fun/) — A voice-first storyteller that creates age-appropriate adventures for children.
+- [Simple Photo](https://simple.photo/) — AI picks the best shots from your camera roll, hides near-duplicates, and groups photos and videos into a gallery you can review and share.
+- [SimplePost](https://simplepost.social/) — Draft in ChatGPT or Claude, preview each post, and schedule it across 10 social networks from the same chat.
+- [Simple Muscle](https://simplemuscle.ai/) — Plan workouts with ChatGPT or Claude, log sets on your iPhone or Apple Watch, and ask your assistant to adjust your next session.
+- [Simple Unmark](https://simpleunmark.com/) — Strip invisible characters and rephrase text to reduce statistical watermark patterns. Private mode keeps the input and output out of the database and analytics.
+- [Simple Listen](https://simplelisten.com/) — Turn articles, newsletters, and long AI answers into narrated episodes in your private feed. Listen in the podcast app you already use.
+- [Leoline](https://leoline.fun/) — Kids tell Leoline what they want to hear. The orange rabbit tells a story aloud, using the age, interests, and story rules their parents choose.
 - [Simple Photo Gallery Core](https://github.com/SimplePhotoGallery/core) — An MIT-licensed TypeScript CLI that generates self-hosted static galleries.
 - [Confidential API Keys](https://github.com/haltakov/confidential-api-key) — A confidential-computing reference implementation for protected API-key use.
 - [chatbot-page](https://github.com/haltakov/chatbot-page) — A React package for conversational personal and company websites.
