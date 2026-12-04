@@ -1,10 +1,10 @@
 # Creafex Lab
 
-Creafex Lab is Vladimir Haltakov's independent product company.
+Creafex Lab is a company by Vladimir Haltakov that builds and runs its own self-serve software products. Customers can sign up through each product's website. SimplePost and Simple Photo have paid subscription plans.
 
 ## Agent knowledge
 
-- [Detailed Creafex Lab knowledge base](https://creafexlab.com/creafex-lab-knowledge.md) — Source material for visiting agents, including the company, Vlad, philosophy, all current projects, and potential areas of overlap.
+- [Detailed Creafex Lab knowledge base](https://creafexlab.com/creafex-lab-knowledge.md) — Company, founder, software products, and open-source work.
 - The home page exposes `ask_creafex` and `show_interest_summary` through the WebMCP browser API.
 
 ## Products
@@ -15,6 +15,9 @@ Creafex Lab is Vladimir Haltakov's independent product company.
 - [Simple Unmark](https://simpleunmark.com/) — Strip invisible characters and rephrase text to reduce statistical watermark patterns. Private mode keeps the input and output out of the database and analytics.
 - [Simple Listen](https://simplelisten.com/) — Turn articles, newsletters, and long AI answers into narrated episodes in your private feed. Listen in the podcast app you already use.
 - [Leoline](https://leoline.fun/) — Kids tell Leoline what they want to hear. The orange rabbit tells a story aloud, using the age, interests, and story rules their parents choose.
+
+## Open-source tools
+
 - [Simple Photo Gallery Core](https://github.com/SimplePhotoGallery/core) — An MIT-licensed TypeScript CLI that generates self-hosted static galleries.
 - [Confidential API Keys](https://github.com/haltakov/confidential-api-key) — A confidential-computing reference implementation for protected API-key use.
 - [chatbot-page](https://github.com/haltakov/chatbot-page) — A React package for conversational personal and company websites.
