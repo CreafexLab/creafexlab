@@ -166,11 +166,11 @@ export default function Home() {
 
         <section className="hero" aria-labelledby="hero-title">
           <div className="hero-copy">
-            <h1 id="hero-title">I build and run my own software.</h1>
+            <h1 id="hero-title">The apps I wanted to use.</h1>
             <p>
               I&apos;m Vladimir Haltakov, the solo founder of Creafex Lab in Munich.
-              I develop all six apps here. You can get started with each one on
-              its own website.
+              I build and run these six software products. You can try each one
+              on its own website.
             </p>
             <a className="hero-link" href="#projects">
               Browse the products
