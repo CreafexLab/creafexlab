@@ -166,15 +166,16 @@ export default function Home() {
 
         <section className="hero" aria-labelledby="hero-title">
           <div className="hero-copy">
-            <h1 id="hero-title">Creafex Lab</h1>
+            <h1 id="hero-title">
+              Creafex{" "}
+              <span className="bg-[linear-gradient(105deg,var(--blue)_5%,var(--violet)_78%)] bg-clip-text text-transparent">
+                Lab
+              </span>
+            </h1>
             <p>
               A company by Vladimir Haltakov that builds and runs its own
               software products.
             </p>
-            <a className="hero-link" href="#projects">
-              Browse the products
-              <Arrow />
-            </a>
           </div>
           <Image
             className="hero-art"
@@ -188,14 +189,7 @@ export default function Home() {
         </section>
 
         <section className="projects" id="projects" aria-labelledby="projects-title">
-          <div className="section-heading">
-            <h2 id="projects-title">Products</h2>
-            <p>
-              <a href="https://simplepost.social/pricing/">SimplePost</a> and{" "}
-              <a href="https://simple.photo/#pricing">Simple Photo</a> both
-              offer monthly subscriptions.
-            </p>
-          </div>
+          <h2 className="section-heading" id="projects-title">Products</h2>
 
           <div className="project-grid">
             {products.map((product, index) => (
@@ -256,9 +250,10 @@ export default function Home() {
           <div>
             <h2 id="contact-title">Vladimir Haltakov, founder</h2>
             <p>
-              I spent 12 years working on computer vision and localization at
-              BMW, earned a PhD in machine learning at the Technical University
-              of Munich, and later led engineering at a startup.
+              I&apos;ve been building software for over 20 years. I spent 12 years
+              working on computer vision and localization at BMW, earned a PhD
+              in machine learning at the Technical University of Munich, and
+              later led engineering at a startup.
             </p>
           </div>
           <a
