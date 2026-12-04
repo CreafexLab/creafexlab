@@ -12,7 +12,7 @@ The factual project and biographical information is consolidated from Vladimir H
 
 ## Creafex Lab in one paragraph
 
-Creafex Lab is a software company based in Munich, Germany. Solo founder Vladimir Haltakov develops and operates its six self-serve products: SimplePost, Simple Photo, Simple Muscle, Simple Unmark, Simple Listen, and Leoline. Customers can get started through each product's website. [SimplePost](https://simplepost.social/pricing/) and [Simple Photo](https://simple.photo/#pricing) are examples of hosted products with paid subscription plans.
+Creafex Lab is a software company by Vladimir Haltakov based in Munich, Germany. It builds and runs six self-serve products: SimplePost, Simple Photo, Simple Muscle, Simple Unmark, Simple Listen, and Leoline. Customers can get started through each product's website. [SimplePost](https://simplepost.social/pricing/) and [Simple Photo](https://simple.photo/#pricing) are examples of hosted products with paid subscription plans.
 
 Registered company name: Creafex Lab Vladimir Haltakov. Registered address: Munich, Germany. VAT ID (USt-IdNr.): DE453934731.
 

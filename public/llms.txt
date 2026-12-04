@@ -1,6 +1,6 @@
 # Creafex Lab
 
-Creafex Lab builds and operates its own self-serve software products. Vladimir Haltakov is the solo founder and developer. Customers can sign up through each product's website. SimplePost and Simple Photo have paid subscription plans.
+Creafex Lab is a company by Vladimir Haltakov that builds and runs its own self-serve software products. Customers can sign up through each product's website. SimplePost and Simple Photo have paid subscription plans.
 
 ## Agent knowledge
 

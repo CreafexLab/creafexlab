@@ -7,9 +7,9 @@ import "./globals.css";
 // copy at runtime (which makes the icons flash oversized on first paint).
 config.autoAddCss = false;
 
-const title = "Creafex Lab | Software products by Vladimir Haltakov";
+const title = "Creafex Lab";
 const description =
-  "Creafex Lab is a Munich software company that owns and runs six self-serve apps built by solo founder Vladimir Haltakov, including SimplePost and Simple Photo.";
+  "Creafex Lab is a software company by Vladimir Haltakov. It builds and runs its own products, including SimplePost and Simple Photo.";
 
 export const metadata: Metadata = {
   title,
