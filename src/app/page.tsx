@@ -17,17 +17,7 @@ const socials = [
   { label: "Vladimir Haltakov on GitHub", href: "https://github.com/haltakov", icon: faGithub },
 ] as const;
 
-const projects = [
-  {
-    name: "Simple Photo",
-    label: "Photo stories",
-    description: "AI picks the best shots from your camera roll, hides near-duplicates, and groups photos and videos into a gallery you can review and share.",
-    href: "https://simple.photo",
-    accent: "blue",
-    icon: "/products/simple-photo-icon.png",
-    screenshot: "/products/simple-photo-launch.jpg",
-    imageAlt: "Trip photos grouped by place in Simple Photo",
-  },
+const products = [
   {
     name: "SimplePost",
     label: "Social publishing",
@@ -39,9 +29,19 @@ const projects = [
     imageAlt: "A social post preview in the SimplePost chat app",
   },
   {
+    name: "Simple Photo",
+    label: "Photo galleries",
+    description: "Turn photos and videos into shareable galleries. AI suggests how to group them and which near-duplicates to hide.",
+    href: "https://simple.photo",
+    accent: "blue",
+    icon: "/products/simple-photo-icon.png",
+    screenshot: "/products/simple-photo-launch.jpg",
+    imageAlt: "Trip photos grouped by place in Simple Photo",
+  },
+  {
     name: "Simple Muscle",
     label: "Strength training",
-    description: "Plan workouts with ChatGPT or Claude, log sets on your iPhone or Apple Watch, and ask your assistant to adjust your next session.",
+    description: "Connect ChatGPT or Claude to plan workouts, then track your sets on iPhone or Apple Watch.",
     href: "https://simplemuscle.ai",
     accent: "indigo",
     icon: "/products/simple-muscle-icon.png",
@@ -51,7 +51,7 @@ const projects = [
   {
     name: "Simple Unmark",
     label: "AI text cleanup",
-    description: "Strip invisible characters and rephrase text to reduce statistical watermark patterns. Private mode keeps the input and output out of the database and analytics.",
+    description: "Remove invisible characters from AI-generated text and rewrite it to reduce statistical watermark patterns.",
     href: "https://simpleunmark.com",
     accent: "teal",
     icon: "/products/simple-unmark-icon.png",
@@ -61,7 +61,7 @@ const projects = [
   {
     name: "Simple Listen",
     label: "Personal podcasts",
-    description: "Turn articles, newsletters, and long AI answers into narrated episodes in your private feed. Listen in the podcast app you already use.",
+    description: "Turn articles, newsletters, and AI responses into narrated episodes in your private podcast feed.",
     href: "https://simplelisten.com",
     accent: "orange",
     icon: "/products/simple-listen-icon.png",
@@ -71,7 +71,7 @@ const projects = [
   {
     name: "Leoline",
     label: "Stories for kids",
-    description: "Kids tell Leoline what they want to hear. The orange rabbit tells a story aloud, using the age, interests, and story rules their parents choose.",
+    description: "Kids ask for a story out loud. Leoline tells it based on their age, interests, and the settings their parents choose.",
     href: "https://leoline.fun",
     accent: "orange",
     icon: "/products/leoline-icon.png",
@@ -103,7 +103,7 @@ function JsonLd() {
     url: "https://creafexlab.com",
     logo: "https://creafexlab.com/logo-mark.png",
     description:
-      "Creafex Lab is Vladimir Haltakov's independent software product company.",
+      "Creafex Lab builds and operates self-serve software products. Vladimir Haltakov is its solo founder and developer.",
     founder: {
       "@type": "Person",
       "@id": "https://haltakov.com/#person",
@@ -158,95 +158,60 @@ export default function Home() {
             <span>Creafex Lab</span>
           </a>
 
-          <a
-            className="founder-link"
-            href="https://haltakov.com"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <span className="founder-link__quiet">A company by</span>
-            Vladimir Haltakov
-            <Arrow diagonal />
+          <a className="founder-link" href="#contact">
+            About the founder
+            <Arrow />
           </a>
         </header>
 
-        <section
-          className="relative grid grid-cols-1 items-start gap-6 pt-8 pb-11 min-[620px]:gap-7 min-[620px]:pt-10 min-[620px]:pb-12 min-[900px]:grid-cols-[minmax(0,1.6fr)_minmax(280px,0.6fr)] min-[900px]:items-end min-[900px]:gap-10 min-[900px]:pt-11 min-[900px]:pb-14"
-          aria-labelledby="hero-title"
-        >
+        <section className="hero" aria-labelledby="hero-title">
+          <div className="hero-copy">
+            <h1 id="hero-title">I build and run my own software.</h1>
+            <p>
+              I&apos;m Vladimir Haltakov, the solo founder of Creafex Lab in Munich.
+              I develop all six apps here. You can get started with each one on
+              its own website.
+            </p>
+            <a className="hero-link" href="#projects">
+              Browse the products
+              <Arrow />
+            </a>
+          </div>
           <Image
-            className="pointer-events-none absolute top-0 right-[-120px] z-0 h-auto w-[280px] rotate-[7deg] opacity-[0.08] saturate-[0.9] min-[620px]:top-[-20px] min-[620px]:right-[-90px] min-[620px]:w-[340px] min-[620px]:opacity-[0.12] min-[900px]:top-[-56px] min-[900px]:right-[2%] min-[900px]:w-[clamp(250px,27vw,360px)]"
+            className="hero-art"
             src="/logo-hero.png"
             alt=""
             aria-hidden="true"
             width={1000}
             height={1187}
-            priority
+            sizes="(max-width: 760px) 200px, 30vw"
           />
-          <div className="relative z-[1]">
-            <p className="m-0 mb-[13px] flex items-center gap-2.5 font-mono text-[11px] leading-[1.2] font-semibold tracking-[0.13em] text-[#57627c] uppercase">
-              <span className="size-[7px] rounded-full bg-[var(--blue)] shadow-[0_0_0_5px_rgba(36,107,253,0.1)]" />
-              Independent product studio
-            </p>
-            <h1
-              id="hero-title"
-              className="m-0 max-w-[800px] font-[family-name:var(--display)] text-[clamp(36px,10vw,50px)] leading-[0.95] font-[650] tracking-[-0.072em] min-[620px]:text-[clamp(40px,5vw,70px)]"
-            >
-              Creafex{" "}
-              <span className="bg-[linear-gradient(105deg,var(--blue)_5%,var(--violet)_78%)] bg-clip-text text-transparent">
-                Lab
-              </span>
-            </h1>
-            <a
-              className="mt-[18px] inline-flex items-center gap-[11px] border-b border-[#aeb8cf] pb-[5px] text-sm font-[680] transition-[gap,border-color] duration-[180ms] ease-in-out hover:gap-4 hover:border-[var(--blue)]"
-              href="#projects"
-            >
-              See what we&apos;re building
-              <Arrow />
-            </a>
-          </div>
-
-          <div
-            className="pointer-events-none absolute inset-x-[-4vw] bottom-3 h-20"
-            aria-hidden="true"
-          >
-            <span className="absolute top-[35px] left-0 z-[1] size-[7px] rounded-full border-2 border-[var(--paper)] bg-[var(--blue)] shadow-[0_0_0_1px_rgba(36,107,253,0.3)]" />
-            <svg
-              className="h-full w-full overflow-visible"
-              viewBox="0 0 1200 146"
-              preserveAspectRatio="none"
-            >
-              <path
-                className="fill-none stroke-[var(--violet)] stroke-2 opacity-[0.28] [stroke-dasharray:2_8] [stroke-linecap:round]"
-                d="M8 70C190 70 178 22 350 52S535 126 690 84s222-78 502-18"
-              />
-            </svg>
-            <span className="absolute top-[33px] right-0 z-[1] size-[7px] rounded-full border-2 border-[var(--paper)] bg-[var(--violet)] shadow-[0_0_0_1px_rgba(36,107,253,0.3)]" />
-          </div>
         </section>
 
         <section className="projects" id="projects" aria-labelledby="projects-title">
           <div className="section-heading">
-            <p className="eyebrow">Selected projects</p>
-            <h2 id="projects-title">
-              Apps that make life <span>simpler</span> with AI.
-            </h2>
+            <h2 id="projects-title">Products</h2>
+            <p>
+              <a href="https://simplepost.social/pricing/">SimplePost</a> and{" "}
+              <a href="https://simple.photo/#pricing">Simple Photo</a> both
+              offer monthly subscriptions.
+            </p>
           </div>
 
           <div className="project-grid">
-            {projects.map((project, index) => (
+            {products.map((product, index) => (
               <a
-                className={`project-card project-card--${project.accent}`}
-                href={project.href}
+                className={`project-card project-card--${product.accent}`}
+                href={product.href}
                 target="_blank"
                 rel="noreferrer"
-                key={project.name}
+                key={product.name}
               >
                 <div className="project-preview">
                   <Image
                     className="project-screenshot"
-                    src={project.screenshot}
-                    alt={project.imageAlt}
+                    src={product.screenshot}
+                    alt={product.imageAlt}
                     width={1270}
                     height={760}
                     sizes="(max-width: 760px) calc(100vw - 54px), (max-width: 1100px) 46vw, 520px"
@@ -260,19 +225,19 @@ export default function Home() {
                 <div className="project-card__body">
                   <div className="project-label">
                     <Image
-                      src={project.icon}
+                      src={product.icon}
                       alt=""
                       aria-hidden="true"
                       width={24}
                       height={24}
                     />
-                    <span>{project.label}</span>
+                    <span>{product.label}</span>
                   </div>
-                  <h3>{project.name}</h3>
-                  <p>{project.description}</p>
+                  <h3>{product.name}</h3>
+                  <p>{product.description}</p>
                 </div>
                 <span className="project-url">
-                  {project.href.replace("https://", "")}
+                  {product.href.replace("https://", "")}
                 </span>
               </a>
             ))}
@@ -290,19 +255,20 @@ export default function Home() {
             VH
           </div>
           <div>
-            <h2 id="contact-title">Get in touch</h2>
+            <h2 id="contact-title">Vladimir Haltakov, founder</h2>
             <p>
-              Got a question, an idea, or some feedback? Message me in the chat
-              on haltakov.com.
+              I spent 12 years working on computer vision and localization at
+              BMW, earned a PhD in machine learning at the Technical University
+              of Munich, and later led engineering at a startup.
             </p>
           </div>
           <a
             className="contact-strip__link"
-            href="https://haltakov.com"
+            href="https://haltakov.com/about"
             target="_blank"
             rel="noreferrer"
           >
-            haltakov.com
+            More about me
             <Arrow diagonal />
           </a>
         </section>

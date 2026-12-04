@@ -508,7 +508,7 @@ export default function AgentBriefing() {
               WebMCP
             </span>
           </div>
-          <p>Try: “Explore Creafex Lab for me and show what&apos;s relevant.”</p>
+          <p>Try asking which Creafex Lab apps fit what you need.</p>
         </div>
         <a href={KNOWLEDGE_BASE_URL}>Source ↗</a>
       </aside>

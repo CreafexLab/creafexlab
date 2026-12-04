@@ -7,17 +7,19 @@ import "./globals.css";
 // copy at runtime (which makes the icons flash oversized on first paint).
 config.autoAddCss = false;
 
+const title = "Creafex Lab | Software products by Vladimir Haltakov";
+const description =
+  "Creafex Lab is a Munich software company that owns and runs six self-serve apps built by solo founder Vladimir Haltakov, including SimplePost and Simple Photo.";
+
 export const metadata: Metadata = {
-  title: "Creafex Lab — Useful software, built with care",
-  description:
-    "Creafex Lab is Vladimir Haltakov's independent product company, building Simple Photo, SimplePost, Simple Muscle, Simple Unmark, Simple Listen, and Leoline.",
+  title,
+  description,
   authors: [{ name: "Vladimir Haltakov", url: "https://haltakov.com" }],
   metadataBase: new URL("https://creafexlab.com"),
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Creafex Lab",
-    description:
-      "An independent product company by Vladimir Haltakov, building focused software where design and AI meet.",
+    title,
+    description,
     url: "https://creafexlab.com/",
     type: "website",
     siteName: "Creafex Lab",
@@ -33,9 +35,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Creafex Lab",
-    description:
-      "An independent product company by Vladimir Haltakov, building focused software where design and AI meet.",
+    title,
+    description,
     creator: "@haltakov",
     images: ["/social.jpg"],
   },

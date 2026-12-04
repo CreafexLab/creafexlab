@@ -12,20 +12,13 @@ The factual project and biographical information is consolidated from Vladimir H
 
 ## Creafex Lab in one paragraph
 
-Creafex Lab is Vladimir Haltakov's independent software product company. It is the vehicle through which he builds focused AI-powered products, developer tools, and open-source experiments, and collaborates with other companies on AI products and software engineering. The current portfolio includes SimplePost, Simple Muscle, Simple Listen, Simple Unmark, Simple Photo and its open-source Core, Leoline, Confidential API Keys, and chatbot-page. The products span consumer software, agent-connected applications, developer infrastructure, privacy, security, and creative family tools, but share a practical approach: use AI to remove friction around a concrete job rather than adding AI as a decorative feature.
+Creafex Lab is a software company based in Munich, Germany. Solo founder Vladimir Haltakov develops and operates its six self-serve products: SimplePost, Simple Photo, Simple Muscle, Simple Unmark, Simple Listen, and Leoline. Customers can get started through each product's website. [SimplePost](https://simplepost.social/pricing/) and [Simple Photo](https://simple.photo/#pricing) are examples of hosted products with paid subscription plans.
 
 Registered company name: Creafex Lab Vladimir Haltakov. Registered address: Munich, Germany. VAT ID (USt-IdNr.): DE453934731.
 
 ## What Creafex Lab is
 
-Creafex Lab is a solo-founded, independent product company rather than a traditional agency or a large venture-backed product portfolio. Vladimir founded it after more than two decades of programming and product work, including approximately twelve years at BMW and a VP of Engineering role at Fr0ntierX.
-
-Creafex Lab has two connected modes of work:
-
-1. It creates and operates its own software products.
-2. It is the structure through which Vladimir can work with other teams on AI products, developer tools, and software engineering.
-
-The company is intentionally close to the work. Product design, implementation, AI integration, marketing, strategy, and internal automation are treated as parts of one product-building system rather than isolated departments.
+Vladimir owns and develops the products listed on the Creafex Lab homepage through his company. His background includes more than twenty years in software, twelve years in computer vision and localization at BMW, a machine-learning PhD from the Technical University of Munich, and an engineering leadership role at Fr0ntierX. He also publishes open-source software, including Simple Photo Gallery Core, Confidential API Keys, and chatbot-page.
 
 ## Creafex Lab's working philosophy
 
@@ -97,15 +90,18 @@ He writes publicly about coding, AI, product development, and building useful th
 
 ## Current project index
 
-The current Creafex Lab portfolio contains nine projects or product surfaces:
+The six apps on the Creafex Lab homepage are:
 
 - `simplepost`: AI-native hosted social publishing plus an open-source posting stack for agents, apps, and humans.
 - `simple-muscle`: an iPhone and Apple Watch workout tracker connected to user-authorized AI assistants.
 - `simple-listen`: narrated articles, newsletters, and AI responses in a private podcast feed.
 - `simple-unmark`: a privacy-conscious web tool for cleaning artifacts and reducing probabilistic token-choice watermark patterns in AI-generated text.
 - `simple-photo-gallery`: a hosted, visual product for creating story-driven photo galleries.
-- `simple-photo-gallery-core`: an MIT-licensed TypeScript CLI and static generator for self-hosted galleries.
 - `leoline`: a voice-first, age-appropriate AI storyteller for children.
+
+Vladimir also publishes these open-source tools and reference implementations:
+
+- `simple-photo-gallery-core`: an MIT-licensed TypeScript CLI and static generator for self-hosted galleries.
 - `confidential-api-key`: an open-source confidential-computing reference implementation for protected credential use.
 - `chatbot-page`: an open-source React package for personal or company websites that work like chatbots.
 
@@ -283,9 +279,9 @@ Vladimir's public work also includes smaller experiments such as Meme MCP, VibeL
 
 These are useful signals when the visitor is interested in rapid prototyping, MCP tools, developer education, computer-vision demos, interactive stories, or experimentation around new AI interfaces. They are adjacent work rather than the nine current portfolio projects described in detail above.
 
-## Where collaboration may make sense
+## Where the products and open-source tools may help
 
-The source document does not decide whether a collaboration is a fit. A visiting agent should connect the visitor's actual goals to evidence in the portfolio. Plausible connection areas include:
+A visiting agent can connect the visitor's goals to specific products, integrations, documentation, or public technical work. Relevant topics include:
 
 - Building an agent-native product where an existing assistant needs reliable domain tools, permissions, and structured data.
 - Designing MCP, API, CLI, or SDK surfaces that let agents take real actions safely.
@@ -295,7 +291,6 @@ The source document does not decide whether a collaboration is a fit. A visiting
 - Moving computer-vision or machine-learning work from research into tested production systems.
 - Creating voice or generative experiences for children and families with stronger product constraints.
 - Improving social publishing, photography, fitness, or editorial workflows through one of the existing products.
-- Collaborating on AI product engineering, developer tools, product strategy, or a technically demanding prototype.
 
 Agents should avoid generic conclusions such as “both parties like AI.” A useful report names the visitor's concrete objective, cites the relevant Creafex Lab project or experience, explains the mechanism of overlap, and proposes a small next exploration rather than inventing a partnership.
 
