@@ -3,10 +3,10 @@ set -eu
 
 # Nixpacks selects only a Node major and may cache an older vulnerable package.
 # Install the official security release before dependency installation/builds.
-version=26.12.1
+version=26.15.1
 case "$(uname -m)" in
-  x86_64) arch=x64; checksum=6170b2d474e1c626f43cff3adc118df9fe3b573258a4fc3d850c8dbc6b079bbd ;;
-  aarch64|arm64) arch=arm64; checksum=42aa04922591ee5d4dbc7740d452621acf28508239daa512f5ee8c47ee224fdb ;;
+  x86_64) arch=x64; checksum=382e7f8a496c242fcfa2063d23d7904cb5b0629a6cb059e26548f047511e41ae ;;
+  aarch64|arm64) arch=arm64; checksum=47740c479c839dec174bfffccda8207540211c4d33031759fa168472f2fa6420 ;;
   *) echo "Unsupported Node architecture: $(uname -m)" >&2; exit 1 ;;
 esac
 
